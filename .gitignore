@@ -1,0 +1,11 @@
+.env
+storage/logs/
+storage/temp/
+storage/trading/
+results/*.json
+results/*.csv
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.swp
